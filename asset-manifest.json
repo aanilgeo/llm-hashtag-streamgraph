@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/llm-hashtag-streamgraph/static/css/main.ec427f4b.css",
+    "main.js": "/llm-hashtag-streamgraph/static/js/main.7d5cfbc7.js",
+    "index.html": "/llm-hashtag-streamgraph/index.html",
+    "main.ec427f4b.css.map": "/llm-hashtag-streamgraph/static/css/main.ec427f4b.css.map",
+    "main.7d5cfbc7.js.map": "/llm-hashtag-streamgraph/static/js/main.7d5cfbc7.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ec427f4b.css",
+    "static/js/main.7d5cfbc7.js"
+  ]
+}
